@@ -1,0 +1,5 @@
+Software engineering is the systematic application of engineering principles, methods, and tools to the design, development, testing, deployment, and 
+maintenance of software systems. It focuses on creating reliable, efficient, scalable, and maintainable 
+software that meets user needs and performs effectively within real-world constraints such as time, cost, and resources.
+In simpler terms, software engineering is the discipline of building high-quality software in a structured, organized, and predictable way,
+ combining both technical skills (like programming and design) and engineering practices (like planning, documentation, and quality assurance).
